@@ -37,7 +37,7 @@ Migration readiness: 53/100 · moderate
 | Language | Repo | Status | Install |
 |----------|------|--------|---------|
 | JavaScript / TypeScript | [flaglint-js](https://github.com/flaglint/flaglint-js) | ✅ Stable | `npm install -g flaglint` |
-| Go | [flaglint-go](https://github.com/flaglint/flaglint-go) | 🚧 Coming soon | — |
+| Go | [flaglint-go](https://github.com/flaglint/flaglint-go) | 🧪 Early access | `brew install flaglint/tap/flaglint-go` |
 
 ---
 
@@ -55,8 +55,8 @@ Migration readiness: 53/100 · moderate
 ## Getting involved
 
 - 📖 Read the [docs](https://flaglint.dev/docs/)
-- 🐛 Open an [issue](https://github.com/flaglint/flaglint-js/issues)
-- 🤝 Read [CONTRIBUTING.md](https://github.com/flaglint/flaglint-js/blob/main/CONTRIBUTING.md)
+- 🐛 Open an issue — [flaglint-js](https://github.com/flaglint/flaglint-js/issues) or [flaglint-go](https://github.com/flaglint/flaglint-go/issues)
+- 🤝 Contribute — [flaglint-js](https://github.com/flaglint/flaglint-js/blob/main/CONTRIBUTING.md) or [flaglint-go](https://github.com/flaglint/flaglint-go/blob/main/CONTRIBUTING.md)
 - 🔒 Report security issues via the [security policy](https://github.com/flaglint/flaglint-js/blob/main/SECURITY.md)
 
 ---
@@ -66,5 +66,5 @@ Migration readiness: 53/100 · moderate
 | Repo | Description |
 |------|-------------|
 | [flaglint-js](https://github.com/flaglint/flaglint-js) | JavaScript / TypeScript CLI |
-| [flaglint-go](https://github.com/flaglint/flaglint-go) | Go CLI *(coming soon)* |
+| [flaglint-go](https://github.com/flaglint/flaglint-go) | Go CLI |
 | [flaglint.dev](https://github.com/flaglint/flaglint.dev) | Website and documentation |
